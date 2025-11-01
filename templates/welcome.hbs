@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to {{appName}}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+        }
+        .content {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 0 0 10px 10px;
+        }
+        .welcome-message {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .features {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .feature-item {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+        .button {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Welcome to {{appName}}!</h1>
+    </div>
+    
+    <div class="content">
+        <div class="welcome-message">
+            <h2>Hello {{name}}!</h2>
+            <p>Thank you for joining our platform. We're excited to have you on board!</p>
+        </div>
+        
+        <div class="features">
+            <h3>What you can do now:</h3>
+            <div class="feature-item">✓ Complete your profile setup</div>
+            <div class="feature-item">✓ Explore our features</div>
+            <div class="feature-item">✓ Connect with other users</div>
+            <div class="feature-item">✓ Access premium content</div>
+        </div>
+        
+        <div style="text-align: center;">
+            <a href="https://yourapp.com/dashboard" class="button">Get Started</a>
+        </div>
+        
+        <p>If you have any questions, feel free to reach out to our support team.</p>
+        
+        <div class="footer">
+            <p>Best regards,<br>The {{appName}} Team</p>
+            <p><small>This email was sent to you because you registered for an account on {{appName}}.</small></p>
+        </div>
+    </div>
+</body>
+</html>
